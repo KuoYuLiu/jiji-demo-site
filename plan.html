@@ -132,12 +132,30 @@
           <p class="lead">每到一個地方就點一下印章。紀錄只存在你自己的瀏覽器裡，下次打開還在。</p>
         </div>
         <div class="stamps reveal">
-          <button type="button" class="stamp" data-stamp="station" aria-pressed="false">集集車站<small>檜木站房</small></button>
-          <button type="button" class="stamp" data-stamp="street" aria-pressed="false">站前老街<small>吃一支香蕉冰</small></button>
-          <button type="button" class="stamp" data-stamp="wuchang" aria-pressed="false">武昌宮<small>震災遺址</small></button>
-          <button type="button" class="stamp" data-stamp="mingxin" aria-pressed="false">明新書院<small>文昌帝君</small></button>
-          <button type="button" class="stamp" data-stamp="tunnel" aria-pressed="false">綠色隧道<small>樟樹林蔭</small></button>
-          <button type="button" class="stamp" data-stamp="checheng" aria-pressed="false">車埕<small>集集線終點</small></button>
+          <button type="button" class="stamp" data-stamp="station" aria-pressed="false" aria-label="集集車站">
+            <img src="images/jiji-station-front.jpg" alt="集集車站檜木站房的入口與站名牌" loading="lazy">
+            <span class="stamp-label">集集車站<small>檜木站房</small></span>
+          </button>
+          <button type="button" class="stamp" data-stamp="street" aria-pressed="false" aria-label="站前老街">
+            <img src="images/jiji-old-street.jpg" alt="夜間點燈的集集站前老街街口" loading="lazy">
+            <span class="stamp-label">站前老街<small>吃一支香蕉冰</small></span>
+          </button>
+          <button type="button" class="stamp" data-stamp="wuchang" aria-pressed="false" aria-label="武昌宮">
+            <img src="images/wuchang-temple-ruin-01.jpg" alt="武昌宮的紅瓦廟宇、雕飾屋頂與街邊腳踏車" loading="lazy">
+            <span class="stamp-label">武昌宮<small>震災遺址</small></span>
+          </button>
+          <button type="button" class="stamp" data-stamp="mingxin" aria-pressed="false" aria-label="明新書院">
+            <img src="images/mingxin-academy.jpg" alt="明新書院紅磚正殿屋簷、石獅與廟埕" loading="lazy">
+            <span class="stamp-label">明新書院<small>文昌帝君</small></span>
+          </button>
+          <button type="button" class="stamp" data-stamp="tunnel" aria-pressed="false" aria-label="綠色隧道">
+            <img src="images/green-tunnel.jpg" alt="集集綠色隧道中樹冠交錯形成的道路綠蔭" loading="lazy">
+            <span class="stamp-label">綠色隧道<small>樟樹林蔭</small></span>
+          </button>
+          <button type="button" class="stamp" data-stamp="checheng" aria-pressed="false" aria-label="車埕">
+            <img src="images/checheng-platform.jpg" alt="車埕車站月台旁的列車、鐵軌與山景" loading="lazy">
+            <span class="stamp-label">車埕<small>集集線終點</small></span>
+          </button>
         </div>
         <div class="progress" aria-hidden="true"><span id="stamp-bar"></span></div>
         <p id="stamp-text" aria-live="polite">還沒有蓋章，出發吧！</p>
